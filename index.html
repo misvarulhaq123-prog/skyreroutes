@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Discover India's most inspiring destinations with SkyreRoutes. Explore places, experiences and travel inspiration across India." />
+  <meta name="theme-color" content="#102a2a" />
+  <title>SkyreRoutes — Find your way to wonder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="assets/skyreroutes-logo.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="SkyreRoutes home">
+      <img class="brand-logo" src="assets/skyreroutes-logo.jpg" alt="SkyreRoutes logo" />
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#packages">Packages</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="nav-cta" href="https://wa.me/918606713114?text=Hi%20SkyreRoutes%2C%20I%27d%20like%20help%20planning%20a%20trip." target="_blank" rel="noopener" aria-label="Chat with SkyreRoutes on WhatsApp">Plan a trip <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> YOUR INDIA, YOUR WAY</p>
+        <h1>Find your way<br>to <em>wonder.</em></h1>
+        <p class="hero-copy">From quiet mountain mornings to vibrant coastal sunsets, discover the places that make India unforgettable.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#destinations">Explore destinations <span>↗</span></a>
+          <a class="text-link" href="#experiences">Get inspired <span>↓</span></a>
+        </div>
+      </div>
+      <div class="hero-note"><span class="note-dot"></span> Made for the curious traveller</div>
+      <div class="hero-index">01 <span>/</span> INDIA</div>
+    </section>
+
+    <section class="search-wrap" aria-label="Search destinations">
+      <form class="search-panel" id="searchForm">
+        <label class="search-field">
+          <span class="field-icon">⌕</span>
+          <span><small>WHERE TO?</small><input id="destinationSearch" type="search" placeholder="Search a place or state" autocomplete="off"></span>
+        </label>
+        <div class="search-divider"></div>
+        <label class="search-field">
+          <span class="field-icon">⌖</span>
+          <span><small>TRAVEL STYLE</small>
+            <select id="categoryFilter">
+              <option value="all">All experiences</option>
+              <option value="mountains">Mountains</option>
+              <option value="beaches">Beaches</option>
+              <option value="culture">Culture & heritage</option>
+              <option value="nature">Nature & wildlife</option>
+            </select>
+          </span>
+        </label>
+        <button class="button button-dark search-button" type="submit">Find places <span>↗</span></button>
+      </form>
+    </section>
+
+    <section class="section destinations-section" id="destinations">
+      <div class="section-heading">
+        <div><p class="eyebrow dark-eyebrow">A COUNTRY OF MANY WORLDS</p><h2>Where will India<br><em>take you?</em></h2></div>
+        <p class="section-intro">Every region has a story. Start with a place that speaks to you, then follow the road wherever it leads.</p>
+      </div>
+      <div class="destination-grid" id="destinationGrid">
+        <article class="destination-card card-large" data-name="Kerala Munnar Alleppey" data-category="nature beaches">
+          <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=85" alt="Green Kerala backwaters and tropical landscape">
+          <div class="card-gradient"></div><div class="card-content"><span class="card-kicker">SOUTH INDIA · 01</span><h3>Kerala</h3><p>Backwaters, tea gardens & slow living</p><a href="#plan" aria-label="Explore Kerala">Explore place ↗</a></div>
+        </article>
+        <article class="destination-card" data-name="Rajasthan Jaipur Udaipur Jaisalmer" data-category="culture">
+          <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=900&q=85" alt="Hawa Mahal palace in Jaipur, Rajasthan">
+          <div class="card-gradient"></div><div class="card-content"><span class="card-kicker">NORTH-WEST INDIA · 02</span><h3>Rajasthan</h3><p>Forts, colour & desert skies</p><a href="#plan">Explore place ↗</a></div>
+        </article>
+        <article class="destination-card" data-name="Himachal Pradesh Manali Shimla" data-category="mountains nature">
+          <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=900&q=85" alt="Himalayan mountain scenery in Himachal Pradesh">
+          <div class="card-gradient"></div><div class="card-content"><span class="card-kicker">HIMALAYAS · 03</span><h3>Himachal</h3><p>Mountain air & winding trails</p><a href="#plan">Explore place ↗</a></div>
+        </article>
+        <article class="destination-card" data-name="Goa beaches" data-category="beaches nature">
+          <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=900&q=85" alt="Palm-lined tropical beach in Goa">
+          <div class="card-gradient"></div><div class="card-content"><span class="card-kicker">WEST COAST · 04</span><h3>Goa</h3><p>Coastal escapes & golden hours</p><a href="#plan">Explore place ↗</a></div>
+        </article>
+        <article class="destination-card" data-name="Meghalaya Shillong Cherrapunji" data-category="nature mountains">
+          <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=85" alt="Lush green forest landscape">
+          <div class="card-gradient"></div><div class="card-content"><span class="card-kicker">NORTH-EAST INDIA · 05</span><h3>Meghalaya</h3><p>Living roots & cloud-kissed hills</p><a href="#plan">Explore place ↗</a></div>
+        </article>
+      </div>
+      <p class="no-results" id="noResults" hidden>No matching destinations yet. Try another place or experience.</p>
+      <div class="center-link"><a class="underlined-link" href="#regions">Discover India's regions <span>↗</span></a></div>
+    </section>
+
+    <section class="regions-strip" id="regions">
+      <div><p class="eyebrow">THE BIG PICTURE</p><h2>One country.<br><em>Endless journeys.</em></h2></div>
+      <p>Explore all 28 states and 8 Union Territories, from the Himalayas in the north to the Indian Ocean in the south.</p>
+      <a class="button button-outline" href="#plan">Start exploring <span>↗</span></a>
+    </section>
+
+    <section class="section packages-section" id="packages">
+      <div class="section-heading">
+        <div><p class="eyebrow dark-eyebrow">CURATED JOURNEY COLLECTION</p><h2>Packages made for<br><em>real experiences.</em></h2></div>
+        <p class="section-intro">Explore thoughtfully planned journeys across Kashmir, Himachal, Delhi, Rajasthan and Kerala.</p>
+      </div>
+
+      <div class="package-grid">
+        <article class="package-card">
+          <div class="package-image"><img src="assets/package-3.png" alt="Kashmir mountain and valley views"><span class="package-duration">4 Nights / 5 Days</span></div>
+          <div class="package-body">
+            <p class="package-route">Jammu · Srinagar · Gulmarg · Sonmarg · Pahalgam</p>
+            <h3>Classic Kashmir Journey</h3>
+            <details>
+              <summary>View day-by-day itinerary <span>↗</span></summary>
+              <div class="itinerary">
+                <h4>Day 1 — Jammu to Srinagar</h4><p>Pickup from Jammu railway station and scenic transfer to Srinagar. Brunch en route, hotel check-in and a Shikara ride on Dal Lake if time permits.</p>
+                <h4>Day 2 — Gulmarg</h4><p>Breakfast and lunch. Full-day visit to Gulmarg and the Gondola cable car, activities and tickets at own expense. Return to Srinagar.</p>
+                <h4>Day 3 — Sonmarg</h4><p>Breakfast and visit Sonmarg. Optional activities and Zero Point are available at your own expense. Dinner and return to Srinagar.</p>
+                <h4>Day 4 — Pahalgam</h4><p>Breakfast and journey to Pahalgam via the saffron fields, followed by optional activities at own expense. Proceed to Jammu for the onward connection.</p>
+              </div>
+            </details>
+            <a class="package-inquiry" href="https://wa.me/918606713114?text=Hi%20SkyreRoutes%2C%20I%27m%20interested%20in%20the%205%20Nights%20Kashmir%20package." target="_blank" rel="noopener">Enquire on WhatsApp ↗</a>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div class="package-image"><img src="assets/package-2.png" alt="Agra, Jaipur and Delhi attractions"><span class="package-duration">4 Nights / 5 Days</span></div>
+          <div class="package-body">
+            <p class="package-route">Agra · Delhi · Manali · Himachal</p>
+            <h3>Delhi, Agra & Manali Escape</h3>
+            <details>
+              <summary>View day-by-day itinerary <span>↗</span></summary>
+              <div class="itinerary">
+                <h4>Day 1 — Jammu to Agra</h4><p>Arrival and hotel check-in in Agra. Enjoy dinner followed by a DJ party.</p>
+                <h4>Day 2 — Agra to Delhi</h4><p>Visit the Taj Mahal and Agra Fort, then travel to Delhi by train and check in to the hotel.</p>
+                <h4>Day 3 — Delhi Sightseeing</h4><p>Explore Humayun's Tomb, India Gate, Parliament House, Safdarjung Tomb and Raj Ghat, with meals as per the itinerary.</p>
+                <h4>Day 4 — Old & Modern Delhi</h4><p>Visit the Lotus Temple, Qutub Minar and Mehrauli Archaeological Park. Shopping at Sarojini Market, followed by breakfast, lunch and dinner.</p>
+                <h4>Day 5 — Manali Connection</h4><p>Delhi transfer to Manali for snow-point and temple sightseeing as scheduled.</p>
+              </div>
+            </details>
+            <a class="package-inquiry" href="https://wa.me/918606713114?text=Hi%20SkyreRoutes%2C%20I%27m%20interested%20in%20the%20Delhi%20Agra%20Manali%20package." target="_blank" rel="noopener">Enquire on WhatsApp ↗</a>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div class="package-image"><img src="assets/package-4.png" alt="Charminar and historic Hyderabad"><span class="package-duration">Hyderabad</span></div>
+          <div class="package-body">
+            <p class="package-route">Hyderabad · Local Heritage</p>
+            <h3>Hyderabad Heritage Break</h3>
+            <details>
+              <summary>View package description <span>↗</span></summary>
+              <div class="itinerary">
+                <h4>Included Experience</h4><p>Discover Hyderabad's historic monuments, lively bazaars, old-city culture and architectural landmarks. This itinerary can be customized for 2 or 3 nights with hotel and sightseeing options.</p>
+              </div>
+            </details>
+            <a class="package-inquiry" href="https://wa.me/918606713114?text=Hi%20SkyreRoutes%2C%20I%27d%20like%20details%20of%20the%20Hyderabad%20package." target="_blank" rel="noopener">Enquire on WhatsApp ↗</a>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div class="package-image"><img src="assets/package-8.png" alt="Backwaters and Kerala scenery"><span class="package-duration">4 Nights / 5 Days</span></div>
+          <div class="package-body">
+            <p class="package-route">Kerala · Backwaters · Beaches</p>
+            <h3>Kerala Backwater Journey</h3>
+            <details>
+              <summary>View package description <span>↗</span></summary>
+              <div class="itinerary">
+                <h4>Highlights</h4><p>A relaxed Kerala experience featuring palm-lined backwaters, a traditional houseboat stay, tea and spice country, beach time and local cultural attractions. The final plan is arranged according to the customer's departure point and preferred pace.</p>
+                <h4>Meals</h4><p>Hotel breakfast and selected meals are included. Exact inclusions will be confirmed before booking.</p>
+              </div>
+            </details>
+            <a class="package-inquiry" href="https://wa.me/918606713114?text=Hi%20SkyreRoutes%2C%20I%27m%20interested%20in%20the%204%20Nights%20Kerala%20package." target="_blank" rel="noopener">Enquire on WhatsApp ↗</a>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div class="package-image"><img src="assets/manali-kasol-grahan.png" alt="Manali and Himachal mountain scenery"><span class="package-duration">4 Nights / 5 Days</span></div>
+          <div class="package-body">
+            <p class="package-route">Manali · Solang · Kasol · Kheerganga · Grahan</p>
+            <h3>Manali, Kasol & Grahan Trek</h3>
+            <details>
+              <summary>View day-by-day itinerary <span>↗</span></summary>
+              <div class="itinerary">
+                <h4>Day 1 — Manali</h4><p>Reach Manali and check in to the hotel. Freshen up and visit Solang Valley, Atal Tunnel, Sissu, Koksar, Jogini Waterfall, Hadimba Temple and Mall Road.</p>
+                <h4>Day 2 — Manali to Kasol</h4><p>Explore Naggar Castle, apple orchards and Kais Monastery. Enjoy optional Kullu activities such as rafting or a hot balloon at own expense. Continue to Kasol, explore the markets and cafes, and stay overnight.</p>
+                <h4>Day 3 — Kalga, Pulga & Grahan</h4><p>After breakfast travel via Barshaini and trek through Kalga and Pulga villages, returning to Barshaini. Continue to Kasol, then transfer to Grahan by 4×4 and stay at the homestay.</p>
+                <h4>Day 4 — Grahan Village</h4><p>Explore Grahan village and waterfalls. Return to Kasol by 6 PM and board the overnight bus for Delhi.</p>
+              </div>
+            </details>
+            <a class="package-inquiry" href="https://wa.me/918606713114?text=Hi%20SkyreRoutes%2C%20I%27m%20interested%20in%20the%20Manali%20Kasol%20and%20Grahan%20package." target="_blank" rel="noopener">Enquire on WhatsApp ↗</a>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div class="package-image"><img src="assets/dharamshala-triund.png" alt="Dharamshala and Triund mountain trek"><span class="package-duration">3 Nights / 4 Days</span></div>
+          <div class="package-body">
+            <p class="package-route">Dharamshala · Mcleodganj · Triund</p>
+            <h3>Dharamshala & Triund Adventure</h3>
+            <details>
+              <summary>View day-by-day itinerary <span>↗</span></summary>
+              <div class="itinerary">
+                <h4>Day 0 — Delhi</h4><p>Arrive in Delhi and stay overnight before the onward Volvo journey to Dharamshala.</p>
+                <h4>Day 1 — Dharamshala</h4><p>Pickup on arrival, hotel check-in and local sightseeing, followed by an overnight stay.</p>
+                <h4>Day 2 — Village & Triund Trek</h4><p>After breakfast explore nearby villages. After lunch begin the trek to Triund, where dinner and a bonfire can be arranged.</p>
+                <h4>Day 3 — Mcleodganj</h4><p>Return to Mcleodganj, continue sightseeing and begin the return journey to Delhi.</p>
+              </div>
+            </details>
+            <a class="package-inquiry" href="https://wa.me/918606713114?text=Hi%20SkyreRoutes%2C%20I%27m%20interested%20in%20the%20Triund%20Dharamshala%20package." target="_blank" rel="noopener">Enquire on WhatsApp ↗</a>
+          </div>
+        </article>
+
+        <article class="package-card package-card-wide">
+          <div class="package-image"><img src="assets/rajasthan-desert.png" alt="Rajasthan camel safari in the desert at sunset"><span class="package-duration">6 Nights / 7 Days</span></div>
+          <div class="package-body">
+            <p class="package-route">Kozhikode → Jodhpur → Jaisalmer → Jaipur → Fatehpur Sikri → Agra → Mathura</p>
+            <h3>Royal Rajasthan Educational Tour 2026–27</h3>
+            <details>
+              <summary>View complete itinerary <span>↗</span></summary>
+              <div class="itinerary">
+                <h4>Day 1 — Jodhpur</h4><p>Depart Kozhikode by Train 16312 Sri Ganganagar Express at 12:15 PM. Arrive Jodhpur at 3:25 PM, transfer to hotel and visit the local market subject to arrival time.</p>
+                <h4>Day 2 — Jodhpur to Jaisalmer</h4><p>Visit Mehrangarh Fort, Jaswant Thada and Umaid Bhawan Palace exterior, then continue to Jaisalmer after lunch.</p>
+                <h4>Day 3 — Jaisalmer Desert Experience</h4><p>Visit Jaisalmer Fort, Patwon Ki Haveli and Gadisar Lake. Enjoy camel ride, jeep safari, sunset at Sam Sand Dunes, Rajasthani dinner, folk dance and campfire, then begin the overnight journey to Jaipur.</p>
+                <h4>Day 4 — Jaipur</h4><p>Morning arrival and sightseeing at Amber Fort, Jal Mahal, Hawa Mahal, City Palace and a local market.</p>
+                <h4>Day 5 — Fatehpur Sikri to Agra</h4><p>After breakfast, visit Buland Darwaza, Jama Masjid, Sheikh Salim Chishti's tomb, Diwan-i-Khas, Panch Mahal and Jodha Bai Palace, then continue to Agra.</p>
+                <h4>Day 6 — Agra Departure</h4><p>Visit the Taj Mahal, Agra Fort and Mehtab Bagh. Later transfer to Mathura Junction for Train 12626 Kerala Express at 9:38 PM.</p>
+                <h4>Group</h4><p>40 students and 4 faculty members. Tour highlights include major forts, palaces, lakes, heritage monuments and a complete desert cultural experience.</p>
+              </div>
+            </details>
+            <a class="package-inquiry" href="https://wa.me/918606713114?text=Hi%20SkyreRoutes%2C%20I%27d%20like%20details%20of%20the%20Royal%20Rajasthan%20Educational%20Tour." target="_blank" rel="noopener">Enquire on WhatsApp ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section experiences-section" id="experiences">
+      <div class="section-heading compact-heading">
+        <div><p class="eyebrow dark-eyebrow">TRAVEL YOUR OWN WAY</p><h2>Choose your <em>kind of escape.</em></h2></div>
+        <p class="section-intro">Not sure where to go? Begin with the feeling you want to find.</p>
+      </div>
+      <div class="experience-grid">
+        <a class="experience-item" href="#destinations"><span class="experience-number">01</span><span class="experience-icon">⌁</span><span><strong>Into the mountains</strong><small>Hills, hikes and fresh air</small></span><span class="experience-arrow">↗</span></a>
+        <a class="experience-item" href="#destinations"><span class="experience-number">02</span><span class="experience-icon">☼</span><span><strong>By the sea</strong><small>Beaches and coastal towns</small></span><span class="experience-arrow">↗</span></a>
+        <a class="experience-item" href="#destinations"><span class="experience-number">03</span><span class="experience-icon">⌂</span><span><strong>Stories of India</strong><small>Heritage, food and culture</small></span><span class="experience-arrow">↗</span></a>
+        <a class="experience-item" href="#destinations"><span class="experience-number">04</span><span class="experience-icon">✳</span><span><strong>Into the wild</strong><small>Forests, rivers and wildlife</small></span><span class="experience-arrow">↗</span></a>
+      </div>
+    </section>
+
+    <section class="planning-banner" id="plan">
+      <div class="planning-image"></div>
+      <div class="planning-content">
+        <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+        <h2>Every great journey<br>starts with a <em>why.</em></h2>
+        <p>Tell us what you're dreaming of. We're building tools to help you turn that idea into an India itinerary.</p>
+        <a class="button button-light" href="https://wa.me/918606713114?text=Hi%20SkyreRoutes%2C%20I%27d%20like%20help%20planning%20a%20trip." target="_blank" rel="noopener">Plan with SkyreRoutes on WhatsApp <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="about-section section" id="about">
+      <p class="eyebrow dark-eyebrow">THE SKYREROUTES PROMISE</p>
+      <div class="about-row"><h2>Travel deeper.<br><em>See more.</em></h2><p>SkyreRoutes is your starting point for discovering India — thoughtfully curated inspiration, destination guides and practical trip-planning resources. The journey is yours; we'll help you find the way.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#" aria-label="SkyreRoutes home"><img class="brand-logo" src="assets/skyreroutes-logo.jpg" alt="SkyreRoutes logo" /></a>
+    <p>Find your way to wonder.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> SkyreRoutes. All rights reserved.</span><span>Made for journeys across India.</span><a href="https://wa.me/918606713114?text=Hi%20SkyreRoutes%2C%20I%27d%20like%20more%20information." target="_blank" rel="noopener">WhatsApp us ↗</a></div>
+  </footer>
+  <a class="whatsapp-float" href="https://wa.me/918606713114?text=Hi%20SkyreRoutes%2C%20I%27d%20like%20help%20planning%20a%20trip." target="_blank" rel="noopener" aria-label="Chat with SkyreRoutes on WhatsApp"><span class="whatsapp-icon">☎</span><span>WhatsApp us</span></a>
+  <script src="script.js"></script>
+</body>
+</html>
